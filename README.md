@@ -1,12 +1,45 @@
-# React + Vite
+<img width="1075" height="1333" alt="image" src="https://github.com/user-attachments/assets/1f44d609-9348-41d2-af84-432c49663a2f" />
+# Backend Flip Book 📘
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple visual learning tool designed to help students understand basic backend concepts.
 
-Currently, two official plugins are available:
+Instead of only reading theory, this flip book presents ideas such as APIs, request flow, HTTP methods, and status codes in a more visual and step-by-step way.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🔍 About the Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project was created for SIT331 as a way to clearly explain backend concepts.
+
+It focuses on showing how a request moves through a backend system, from the client to the server and back as a response.
+
+The goal was to make the concepts easier to understand for students who are new to backend development.
+
+---
+
+## 🧠 Concepts Covered
+
+- What an API is  
+- Request and response flow  
+- HTTP methods (GET, POST, PUT, DELETE)  
+- Status codes (200, 201, 204, 404)  
+- Using Postman to test APIs  
+- Backend structure (endpoint → controller → data → response)
+
+---
+
+## ⚙️ Tech Stack
+
+- React  
+- Vite  
+- CSS  
+
+---
+
+## 🚀 How to Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/jinyorjin/Backend-Flip-Book.git
+cd Backend-Flip-Book
